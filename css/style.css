@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Cairo', sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 0.9rem 1.25rem;
+}
+
+.student-item {
+    border-right: 4px solid #016235;
+    background-color: #a8c0d8;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+}
+
+.student-item:hover {
+    transform: translateX(-4px);
+}
